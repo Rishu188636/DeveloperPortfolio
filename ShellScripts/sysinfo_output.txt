@@ -1,0 +1,22 @@
+
+System Information Report
+
+Name: Rishu Rana
+Roll Number: 26016600010
+Date: Sun Nov 29 15:08:00 IST 2026
+
+
+--- CPU Information ---
+CPU Model: AMD EPYC 7642 48-Core Processor
+Number of Cores: 4
+
+--- Memory Information ---
+Total Memory: 3.8G | Used Memory: 2.1G | Free Memory: 1.2G
+
+--- Top 3 Processes by CPU Usage ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+RishuRa+   26785  0.0  0.0 115692  3820 pts/0    Ss   08:06   0:00 -bash
+RishuRa+   31219  0.0  0.0 155460  3972 pts/0    R+   08:30   0:00 ps aux
+RishuRa+   31220  0.0  0.0 108072  1892 pts/0    S+   08:30   0:00 head -4
+
+Report generated successfully.
