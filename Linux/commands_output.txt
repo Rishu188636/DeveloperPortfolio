@@ -36,4 +36,3 @@ tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
               total        used        free      shared  buff/cache   available
 Mem:           3.8G        2.1G        1.2G        202M        560M        1.1G
 Swap:            0B          0B          0B
-Swap:            0B          0B          0B
