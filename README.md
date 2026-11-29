@@ -1,25 +1,14 @@
-# Rishu — Developer Portfolio
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+# DeveloperPortfolio
 
----
+Hi, I am Rishu Rana. This is my Developer Portfolio for Linux, Shell Scripting, API and Projects.
 
-## Repository Index
-| Repository | Description | Tech Stack | Status |
-|---|---|---|---|
-| [my_first_repo](https://github.com/Rishu188636/my_first_repo) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/Rishu188636/developer-portfolio) | This portfolio index | Markdown | Active |
+## Sections
+1. Linux/ - Linux Commands
+2. ShellScripts/ - Shell Scripts like backup.sh
+3. API/ - API Outputs
+4. Portfolio/ - My Projects
+5. Screenshots/ - All Screenshots
 
----
-
-## Current Skills
-Python [█████░░░░░] 50%
-Linux / Bash [████░░░░░░] 40%
-Git / GitHub [█████░░░░░] 50%
-
----
-
-## Learning Roadmap
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Links
+- GitHub: [https://www.github.com/Rishu188636]
+- LinkedIn: [https://www.linkedin.com/in/rishu-rana-733805430/]
