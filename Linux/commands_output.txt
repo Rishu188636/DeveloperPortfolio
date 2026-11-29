@@ -1,0 +1,39 @@
+===== ls -la ~ =====
+total 14044
+drwx------.  5 RishuRana RishuRana   258 Nov 29 08:27 .
+drwxr-x-x. 386498 root      root      9723904 Nov 29 08:16 ..
+-rw-rw-r--.  1 RishuRana RishuRana    77 Nov 19 15:15 .baseline.txt
+-rw-------.  1 RishuRana RishuRana 11736 Nov 29 07:56 .bash_history
+-rw-r--r--.  1 RishuRana RishuRana    18 Nov 24  2021 .bash_logout
+-rw-r--r--.  1 RishuRana RishuRana   193 Nov 24  2021 .bash_profile
+-rw-r--r--.  1 RishuRana RishuRana   231 Nov 24  2021 .bashrc
+-rw-rw-r--.  1 RishuRana RishuRana    21 Nov 29 08:30 commands_output.txt
+drwxrwxr-x.  2 RishuRana RishuRana    47 Nov  8 06:36 cse103_backups
+drwxrwxr-x.  3 RishuRana RishuRana    18 Nov  7 06:42 cse103_lab
+drwxrwxr-x.  7 RishuRana RishuRana    60 Nov  9 08:39 Downloads
+-rw-rw-r--.  1 RishuRana RishuRana   334 Jan  7  2022 .emacs
+-rw-rw-r--.  1 root      RishuRana     9 Nov  6 09:45 .magic_string.txt
+-rw-rw-r--.  1 RishuRana RishuRana    24 Nov 19 15:17 secret.txt
+-rw-rw-r--.  1 RishuRana RishuRana   658 Apr  7  2020 .zshrc
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+RishuRa+   26785  0.0  0.0 115692  3820 pts/0    Ss   08:06   0:00 -bash
+RishuRa+   31219  0.0  0.0 155460  3972 pts/0    R+   08:30   0:00 ps aux
+RishuRa+   31220  0.0  0.0 108072  1892 pts/0    S+   08:30   0:00 head -10
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        2.0G     0  2.0G   0% /dev
+tmpfs           2.0G   13M  2.0G   1% /dev/shm
+tmpfs           2.0G  190M  1.8G  10% /run
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/sda        73G   30G   40G  43% /
+/dev/sdd        118G   65G   53G  56% /home
+/dev/sdb        30G   25G  5.7G  82% /common_pool
+
+===== free -h =====
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G        2.1G        1.2G        202M        560M        1.1G
+Swap:            0B          0B          0B
+Swap:            0B          0B          0B
